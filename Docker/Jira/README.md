@@ -12,7 +12,8 @@
 ```shell
 docker run -d --name jira -p 2990:8080 atlassian/jira-software:latest
 ```
-![](/img/jira.jpg)
+
+
 или
 ```shell
 docker run -d --name jira -p 2990:8080 atlassian/jira-software
