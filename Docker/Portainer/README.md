@@ -23,7 +23,6 @@ docker run -d `
   --restart unless-stopped `
   portainer/portainer-ce:latest
 ```
-![](image.png)
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 
@@ -38,6 +37,8 @@ docker run -d \
   --restart unless-stopped \
   portainer/portainer-ce:latest
 ```
+![](/Docker/Portainer/image.png)
+
 
 [Подключиться через браузер по http://localhost:9000/](http://localhost:9000/)
 

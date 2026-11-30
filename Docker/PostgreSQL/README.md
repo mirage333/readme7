@@ -18,7 +18,7 @@ docker run -d `
   -e POSTGRES_PASSWORD=mysecretpassword `
   postgres:alpine
 ```
-![](image.png)
+
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 
@@ -30,6 +30,9 @@ docker run -d \
   -e POSTGRES_PASSWORD=mysecretpassword \
   postgres:alpine
 ```
+![](/Docker/PostgreSQL/image.png)
+
+
 
 Подключиться через `psql`
 ```shell

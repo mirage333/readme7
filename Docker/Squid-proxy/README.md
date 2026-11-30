@@ -15,7 +15,6 @@ docker run -d `
   -p 3128:3128 `
   ubuntu/squid:latest
 ```
-![](image.png)
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 
@@ -26,4 +25,9 @@ docker run -d \
   -p 3128:3128 \
   ubuntu/squid:latest
 ```
+![](/Docker/Squid-proxy/image.png)
+
+
 2. [Настройте браузер использовать proxy: localhost:3128](localhost:3128)
+
+![](image-1.png)

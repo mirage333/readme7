@@ -22,7 +22,7 @@ docker run -d `
   -v ${PWD}:/usr/share/nginx/html `
   nginx:alpine
 ```
-![](/Docker/HTTPserverFiles/image3.png)
+![](image.png)
 
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
@@ -40,3 +40,4 @@ docker run -d \
 ```shell
 curl http://localhost:8082/test.txt
 ```
+![](image-1.png)

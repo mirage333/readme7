@@ -36,7 +36,6 @@ docker run --rm -p 8081:5000 -d `
   -v ~/insolante_data:/opt/core/data `
   ngargaud/insolante
 ```
-![](image.png)
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 
@@ -49,6 +48,8 @@ docker run --rm -p 8081:5000 -d \
   -v ~/insolante_data:/opt/core/data \
   ngargaud/insolante
 ```
+![](image.png)
+
 
 [Открыть проект в браузере http://localhost:8081](http://localhost:8081)
 ![](image-1.png)

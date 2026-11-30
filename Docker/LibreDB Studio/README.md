@@ -11,6 +11,8 @@ docker run -p 3000:3000 ghcr.io/libredb/libredb-studio:latest
 ```
 в консоле вы увидите сгенерированные автоматически e-mail и пароль, которые введёте в Sing In интерфейса приложения в [браузере http://localhost:3000](http://localhost:3000)
 
+![](image-2.png)
+
 или с заданными заранее e-mail и пароль (Git-Bash/Linux)
 ![](image.png)
 ```shell

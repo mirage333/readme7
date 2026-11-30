@@ -20,7 +20,7 @@ docker run -d `
   -v "$(PWD):/usr/local/apache2/htdocs/" `
   httpd:alpine
 ```
-![](image.png)
+![](/Docker/file-server/image.png)
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 

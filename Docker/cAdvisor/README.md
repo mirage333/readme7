@@ -25,6 +25,8 @@ netstat -tuln | grep :8082
 ```shell
 netstat -aon | findstr :8082
 ```
+![](/Docker/cAdvisor/image.png)
+
 
 Загрузка, создание и запуск контейнера с **cAdvisor** в **Windows  Powershell**:
 ```shell
@@ -40,7 +42,8 @@ docker run -d `
   --device=/dev/kmsg `
   lagoudocker/cadvisor:v0.37.0
 ```
-![](image-1.png)
+
+
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 
@@ -60,5 +63,8 @@ docker run -d \
   --device=//dev/kmsg \
   lagoudocker/cadvisor:v0.37.0
 ```
+![](image-1.png)
+
+
 2. [Откройте: http://localhost:8082](http://localhost:8082)
 ![](image-2.png)

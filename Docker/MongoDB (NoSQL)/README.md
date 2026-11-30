@@ -17,7 +17,6 @@ docker run -d `
   -p 27017:27017 `
   mongo:latest
 ```
-![](image.png)
 
 > Если эта команда в Powershell не работает, то удалите из кода апострофы `
 
@@ -28,6 +27,8 @@ docker run -d \
   -p 27017:27017 \
   mongo:latest
 ```
+![](image.png)
+
 
 2. Подключиться через shell
 ```shell
