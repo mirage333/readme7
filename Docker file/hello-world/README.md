@@ -25,7 +25,7 @@ docker build -t hello-world .
 ```
 > Флаг `-t` задает имя образа
 
-![](image-1.png)
+![alt text](/Docker%20file/hello-world/image-1.png)
 
 Создание и запуск контейнера:
 ```shell
