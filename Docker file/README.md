@@ -1,4 +1,3 @@
-![](image.png)
 
 ## Лабораторные работы Docker Dockerfile CLI
 
