@@ -23,16 +23,16 @@ CMD ["echo", "Привет, Docker! 🐳"]
 ```shell
 docker build -t hello-world .
 ```
-> Флаг `-t` задает имя образа
+![](image.png)
 
-![alt text](/Docker%20file/hello-world/image-1.png)
+> Флаг `-t` задает имя образа
 
 Создание и запуск контейнера:
 ```shell
 docker run --rm hello-world
 ```
-![](image-2.png)
-![](image.png)
+
+![](image-1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
